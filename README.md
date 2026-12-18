@@ -82,6 +82,6 @@ Seeking opportunities in:
 
 ## 🌐 Connect
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Higor%20Fernando-blue?style=flat&logo=linkedin)](https://www.linkedin.com/in/higor-fernando-9844a1323)
+[![LinkedIn](https://www.linkedin.com/in/higor-fernando-9844a1323/)
 [![X](https://img.shields.io/badge/X-@HigorWeb3-black?style=flat&logo=x)](https://twitter.com/HigorWeb3)
 [![Dune](https://img.shields.io/badge/Dune-higorweb3-orange?style=flat)](https://dune.com/higorweb3)
