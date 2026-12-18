@@ -25,6 +25,8 @@ An upgradeable DeFi Vault (ERC-4626) integrated with Aave V3, Chainlink Oracle G
 
 🔗 **[View Aether Protocol Repository](https://github.com/higorfernandohf0-lgtm/AETHER-PROTOCOL)**
 
+🔗 **Live demo:** https://aether-protocol-frontend.vercel.app
+
 ---
 
 ## 🔎 Focus
@@ -60,6 +62,8 @@ Security-focused property registry smart contract built with Solidity and Foundr
 - Unit, fuzz, and invariant testing
 🔗 [View Repository](https://github.com/higorfernandohf0-lgtm/On-Chain-Property-Registry)
 
+🔗 **Live demo:** https://on-chain-property-registry-frontend.vercel.app
+
 ### 💵 Stablecoin Liquidity Monitor
 On-chain analytics project tracking stablecoin liquidity, transfer activity, and whale concentration.
 🔗 [View Repository](https://github.com/higorfernandohf0-lgtm/stablecoin-liquidity-monitor)
@@ -82,6 +86,6 @@ Seeking opportunities in:
 
 ## 🌐 Connect
 
-[![LinkedIn](https://www.linkedin.com/in/higor-fernando-9844a1323/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Higor%20Fernando-blue?style=flat&logo=linkedin)](https://www.linkedin.com/in/higor-fernando-9844a1323/)
 [![X](https://img.shields.io/badge/X-@HigorWeb3-black?style=flat&logo=x)](https://twitter.com/HigorWeb3)
 [![Dune](https://img.shields.io/badge/Dune-higorweb3-orange?style=flat)](https://dune.com/higorweb3)
